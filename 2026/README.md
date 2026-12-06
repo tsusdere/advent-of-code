@@ -9,10 +9,11 @@ and has no external dependencies.
 Run the commands below from this `2026/` directory.
 
 Save your personal puzzle input from the Advent of Code site as
-`inputs/day01.txt`. Files under `inputs/` are ignored by Git.
+`inputs/dayNN.txt`, where `NN` is the two-digit day number. Files under `inputs/`
+are ignored by Git.
 
 ```sh
-cargo run --bin day01 < inputs/day01.txt
+cargo run --bin day01
 cargo test --bin day01
 ```
 
@@ -23,11 +24,13 @@ test's `#[ignore]` when its example and expected answer are ready.
 
 ## Start the next day
 
-Copy a day's source file, reset its solutions and sample tests, and use the new
-day number in the commands:
+Day 2 has a starter in [`src/bin/day02.rs`](src/bin/day02.rs). Save your input
+as `inputs/day02.txt`, then run:
 
 ```sh
-cp src/bin/day01.rs src/bin/day02.rs
-cargo run --bin day02 < inputs/day02.txt
+cargo run --bin day02
 cargo test --bin day02
 ```
+
+For later days, copy the starter and update the input path to match the new
+day number.
